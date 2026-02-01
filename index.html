@@ -1,0 +1,61 @@
+<!DOCTYPE html> <!-- This declaration defines the document type and version of HTML -->
+<html lang="en"> <!-- The root element of the HTML document with language attribute set to English -->
+
+<head>
+    <meta charset="UTF-8"> <!-- Character encoding for the document -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Viewport settings for responsive design -->
+    <title>Poppy</title> <!-- Title of the document displayed in the browser tab -->
+</head>
+
+<body class="background4page">
+    <link rel="stylesheet" type="text/css" href="style.css"> <!-- Calls css style file-->
+    <!-- Background music -->
+    <audio id="strawberry" autoplay loop>
+        <source src="wine.mp3" type="audio/mpeg">
+    </audio>
+    <!-- JavaScript to handle autoplay of audio -->
+    <script>
+        //ensures playback starts when page loads
+        window.addEventListener('load', () => {
+            const audio = document.getElementById('strawberry');
+            audio.play().catch(err => {
+                console.warn('Autoplay failed:', err);
+            });
+        });
+    </script>
+    
+    <h1 class="pagetitle">❤︎ Poppy Gough ❤︎</h1>
+    
+    <div align="center">
+        <div class="mainpagetext2">
+            <p>This website is all about you, us and everything I LOVE about our relationship and you. </p>
+            <p>Small secret.. I love everything about our relationship.</p>
+        </div>
+        <br>
+        <!--Buttons: All-->
+        <!--Button for letters-->
+        <a href ="letters.html"><!--Makes button work-->
+        <button class="button"> Letters
+        </button>
+        </a>
+        <!--Button for photos-->
+        <a href ="photos.html"><!--Makes button work-->
+        <button class="button"> Photos
+        </button>
+        </a>
+        <!--Button for lists-->
+        <a href ="lists.html"> <!--Makes button work-->
+        <button class="button"> The List
+        </button>
+        </a>
+        <div class="mainpagetext1">
+            <P>IT IS FINALLY HERE!! I FIGURED IT OUT! I LOVE YOU! Enjoy exploring!</P>
+            <p>Use the buttons above to navigate through the site!</p>
+            <br></br>
+            <p>Updates are to come just saying.</p>
+        </div>
+    </div>
+
+</body>
+
+</html>
